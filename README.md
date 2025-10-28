@@ -21,18 +21,31 @@ E.L.F. Beauty API
 **Project Structure**
 
 BreweryApi/
+
 ├─ Controllers/
+
 │  └─ V1/BreweriesController.cs
+
 ├─ Services/BreweryService.cs
+
 ├─ Repositories/InMemoryBreweryRepository.cs
+
 ├─ Middleware/
+
 │  ├─ ExceptionHandlingMiddleware.cs
+
 │  └─ ApiKeyMiddleware.cs
+
 ├─ DTOs/BreweryDto.cs
+
 ├─ Configuration/ExternalApiSettings.cs
+
 ├─ Infrastructure/DistanceCalculator.cs
+
 ├─ Program.cs
+
 ├─ appsettings.json
+
 └─ README.md
 
 **Prerequisites**
